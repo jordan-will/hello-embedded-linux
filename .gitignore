@@ -1,0 +1,39 @@
+# Build outputs
+build/
+
+# Compiled binaries
+*.o
+*.a
+*.so
+*.elf
+
+# Generated filesystem images
+*.ext2
+*.ext3
+*.ext4
+*.cpio
+*.tar
+
+# Kernel images
+Image
+zImage
+uImage
+vmlinux
+
+# Logs
+*.log
+
+# Temporary/editor files
+*.swp
+*~
+.cache/
+
+# VSCode
+.vscode/
+
+# Python cache
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
